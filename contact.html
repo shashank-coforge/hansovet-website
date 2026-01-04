@@ -1,0 +1,67 @@
+<!-- =========================
+ FILE: contact.html (Contact Form + Google Map)
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us | Hansovet Healthcare</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Hansovet Healthcare Private Limited is an MSME registered pharmaceutical manufacturing company based in Raebareli, Uttar Pradesh, delivering quality allopathic healthcare products.">
+<meta name="keywords" content="Hansovet Healthcare, pharmaceutical manufacturing, pharma company in Uttar Pradesh, MSME pharma manufacturer, allopathic medicines">
+<meta name="author" content="Hansovet Healthcare Private Limited">
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<header>
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="images/logo.png" alt="Hansovet Healthcare Logo" height="55">
+      <h2>Hansovet Healthcare</h2>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="infrastructure.html">Infrastructure</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>
+
+<main>
+<div class="container">
+<div class="py-5">
+<h2>Contact Us</h2>
+<form action="https://formsubmit.co/hansovet2018@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New Enquiry - Hansovet Healthcare">
+<input type="hidden" name="_captcha" value="false">
+<input type="text" name="name" placeholder="Your Name" required><br><br>
+<input type="email" name="email" placeholder="Email" required><br><br>
+<textarea name="message" placeholder="Message" rows="4" required></textarea><br><br>
+<button type="submit">Send Message</button>
+</form>
+<br>
+<iframe src="https://www.google.com/maps?q=Raebareli%20Uttar%20Pradesh&output=embed" width="100%" height="300"></iframe></div>
+</div>
+</main>
+<footer class="bg-primary text-white text-center py-3">
+© 2025 Hansovet Healthcare Private Limited
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
